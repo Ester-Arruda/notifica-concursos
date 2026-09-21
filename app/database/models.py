@@ -16,6 +16,5 @@ class Filtros(Base):
     __tablename__ = "filtros"
 
     id = Column(Integer, primary_key=True)  # sempre 1, ver services/filter_service.py
-    salario_minimo = Column(Float, nullable=True)
     estado = Column(String, nullable=True)
     email = Column(String, nullable=True)

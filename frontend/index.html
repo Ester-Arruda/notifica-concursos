@@ -50,21 +50,32 @@
 
         .estados {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
+            grid-template-columns: repeat(2, 1fr);
             gap: 8px;
         }
 
         .estado {
             display: flex;
             align-items: center;
-            gap: 5px;
+            gap: 6px;
             margin: 0;
             font-weight: normal;
             cursor: pointer;
         }
 
+        .estado span {
+            width: 28px;
+            flex-shrink: 0;
+            font-weight: 600;
+            font-size: 13px;
+        }
+
         .estado input {
-            width: auto;
+            width: 100%;
+            padding: 7px 8px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 13px;
         }
 
         button {
@@ -99,130 +110,148 @@
 
     <form id="formulario">
 
-        <label for="salario">
-            Salário mínimo
-        </label>
-
-        <input
-            id="salario"
-            type="number"
-            min="0"
-            step="0.01"
-            placeholder="Ex.: 5000"
-        >
-
         <label>
-            Estados
+            Salário mínimo por estado
+            <span style="font-weight: normal; font-size: 12px; color: #777;">
+                (deixe em branco para não filtrar por esse estado)
+            </span>
         </label>
 
         <div class="estados">
 
             <label class="estado">
-                <input type="checkbox" value="AC"> AC
+                <span>AC</span>
+                <input type="number" min="0" step="0.01" data-uf="AC" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="AL"> AL
+                <span>AL</span>
+                <input type="number" min="0" step="0.01" data-uf="AL" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="AP"> AP
+                <span>AP</span>
+                <input type="number" min="0" step="0.01" data-uf="AP" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="AM"> AM
+                <span>AM</span>
+                <input type="number" min="0" step="0.01" data-uf="AM" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="BA"> BA
+                <span>BA</span>
+                <input type="number" min="0" step="0.01" data-uf="BA" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="CE"> CE
+                <span>CE</span>
+                <input type="number" min="0" step="0.01" data-uf="CE" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="DF"> DF
+                <span>DF</span>
+                <input type="number" min="0" step="0.01" data-uf="DF" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="ES"> ES
+                <span>ES</span>
+                <input type="number" min="0" step="0.01" data-uf="ES" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="GO"> GO
+                <span>GO</span>
+                <input type="number" min="0" step="0.01" data-uf="GO" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="MA"> MA
+                <span>MA</span>
+                <input type="number" min="0" step="0.01" data-uf="MA" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="MT"> MT
+                <span>MT</span>
+                <input type="number" min="0" step="0.01" data-uf="MT" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="MS"> MS
+                <span>MS</span>
+                <input type="number" min="0" step="0.01" data-uf="MS" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="MG"> MG
+                <span>MG</span>
+                <input type="number" min="0" step="0.01" data-uf="MG" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="PA"> PA
+                <span>PA</span>
+                <input type="number" min="0" step="0.01" data-uf="PA" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="PB"> PB
+                <span>PB</span>
+                <input type="number" min="0" step="0.01" data-uf="PB" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="PR"> PR
+                <span>PR</span>
+                <input type="number" min="0" step="0.01" data-uf="PR" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="PE"> PE
+                <span>PE</span>
+                <input type="number" min="0" step="0.01" data-uf="PE" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="PI"> PI
+                <span>PI</span>
+                <input type="number" min="0" step="0.01" data-uf="PI" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="RJ"> RJ
+                <span>RJ</span>
+                <input type="number" min="0" step="0.01" data-uf="RJ" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="RN"> RN
+                <span>RN</span>
+                <input type="number" min="0" step="0.01" data-uf="RN" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="RS"> RS
+                <span>RS</span>
+                <input type="number" min="0" step="0.01" data-uf="RS" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="RO"> RO
+                <span>RO</span>
+                <input type="number" min="0" step="0.01" data-uf="RO" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="RR"> RR
+                <span>RR</span>
+                <input type="number" min="0" step="0.01" data-uf="RR" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="SC"> SC
+                <span>SC</span>
+                <input type="number" min="0" step="0.01" data-uf="SC" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="SP"> SP
+                <span>SP</span>
+                <input type="number" min="0" step="0.01" data-uf="SP" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="SE"> SE
+                <span>SE</span>
+                <input type="number" min="0" step="0.01" data-uf="SE" placeholder="salário">
             </label>
 
             <label class="estado">
-                <input type="checkbox" value="TO"> TO
+                <span>TO</span>
+                <input type="number" min="0" step="0.01" data-uf="TO" placeholder="salário">
             </label>
 
         </div>
@@ -249,7 +278,6 @@
 
 <script>
     const formulario = document.getElementById("formulario");
-    const salario = document.getElementById("salario");
     const email = document.getElementById("email");
     const mensagem = document.getElementById("mensagem");
 
@@ -271,22 +299,16 @@
 
             const filtros = await resposta.json();
 
-            salario.value =
-                filtros.salario_minimo ?? "";
-
             email.value =
                 filtros.email ?? "";
 
             const estadosSalvos =
-                filtros.estado ?? [];
+                filtros.estado ?? {};
 
-            estados.forEach((checkbox) => {
-
-                checkbox.checked =
-                    estadosSalvos.includes(
-                        checkbox.value
-                    );
-
+            estados.forEach((input) => {
+                const uf = input.dataset.uf;
+                input.value =
+                    estadosSalvos[uf] ?? "";
             });
 
         } catch (erro) {
@@ -306,27 +328,20 @@
             mensagem.textContent =
                 "Salvando...";
 
-            const estadosSelecionados =
-                [...estados]
-                    .filter(
-                        (checkbox) =>
-                            checkbox.checked
-                    )
-                    .map(
-                        (checkbox) =>
-                            checkbox.value
-                    );
+            const estadoSalarios = {};
+
+            estados.forEach((input) => {
+                if (input.value !== "") {
+                    estadoSalarios[input.dataset.uf] =
+                        Number(input.value);
+                }
+            });
 
             const dados = {
 
-                salario_minimo:
-                    salario.value === ""
-                        ? null
-                        : Number(salario.value),
-
                 estado:
-                    estadosSelecionados.length > 0
-                        ? estadosSelecionados
+                    Object.keys(estadoSalarios).length > 0
+                        ? estadoSalarios
                         : null,
 
                 email:
@@ -387,6 +402,12 @@
 
         if (response.ok) {
             alert('Banco de dados apagado com sucesso!');
+                    formulario.reset();
+            email.value = "";
+
+            estados.forEach((input) => {
+                input.value = "";
+            });
         } else {
             alert('Erro ao apagar o banco de dados.');
         }
@@ -394,7 +415,7 @@
         alert('Erro de conexão: ' + erro.message);
         }
     });
-    
+
     carregarFiltros();
 </script>
 

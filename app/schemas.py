@@ -6,17 +6,13 @@ from pydantic import BaseModel, EmailStr, Field
 
 class FiltrosOut(BaseModel):
     """Retorno de GET /filters."""
-    salario_minimo: Optional[float] = None
-    estado: Optional[list[str]] = None
+    estado: Optional[dict[str, float]] = None
     email: Optional[str] = None
-
     model_config = {"from_attributes": True}
 
 
 class FiltrosIn(BaseModel):
-    """Corpo de PUT /filters. Todos os campos sao opcionais (RF10)."""
-    salario_minimo: Optional[float] = Field(default=None, ge=0)
-    estado: Optional[list[str]] = None
+    estado: Optional[dict[str, float]] = None
     email: Optional[EmailStr] = None
 
 
