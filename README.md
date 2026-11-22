@@ -4,38 +4,6 @@ API pessoal em **Python + FastAPI** para monitorar concursos no PCI Concursos,
 conforme a especificação do projeto. Implementa exatamente o escopo descrito:
 sem autenticação, sem múltiplos usuários, SQLite como único banco.
 
-## Estrutura
-
-```
-backend/
-├── app/
-│   ├── main.py                 # cria o FastAPI, inclui as rotas
-│   ├── config.py                # settings (.env)
-│   ├── schemas.py                # Pydantic (API + scraper)
-│   │
-│   ├── api/
-│   │   ├── filters.py            # GET /filters, PUT /filters
-│   │   └── scraper.py            # GET|POST /scraper/run
-│   │
-│   ├── scraper/
-│   │   └── pci.py                # TODO parsing de HTML fica aqui (RNF03)
-│   │
-│   ├── services/
-│   │   ├── filter_service.py     # CRUD do registro único de filtros + regra de match
-│   │   ├── notification_service.py # dedupe (URL já notificada?)
-│   │   ├── cleanup_service.py    # remove registros com +3 meses
-│   │   ├── email_service.py      # monta e envia o e-mail consolidado
-│   │   └── scraper_run_service.py # orquestra o fluxo completo (seção 21)
-│   │
-│   └── database/
-│       ├── database.py           # engine/session SQLAlchemy
-│       └── models.py             # concursos_notificados, filtros
-│
-├── requirements.txt
-├── vercel.json                   # build + cron diário
-└── .env.example
-```
-
 ## Rodando localmente
 
 ```bash
