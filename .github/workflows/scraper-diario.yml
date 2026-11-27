@@ -1,8 +1,6 @@
 name: Rodar scraper de concursos
 
 on:
-  schedule:
-    - cron: "13 8 * * *"
   workflow_dispatch:
 
 jobs:
